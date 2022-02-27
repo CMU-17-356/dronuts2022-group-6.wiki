@@ -1,3 +1,4 @@
+```
 //Customer
 {
     "_id": ObjectID(),
@@ -151,3 +152,4 @@
     "quantity": 2, 
     "subtotal": 5.8,
 } 
+```
